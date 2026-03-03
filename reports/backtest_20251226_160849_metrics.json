@@ -1,0 +1,23 @@
+{
+  "total_trades": 98,
+  "winning_trades": 39,
+  "losing_trades": 59,
+  "win_rate": "39.80%",
+  "total_pnl": "318.7550529198187251327150702",
+  "total_pnl_percent": "3.19%",
+  "avg_win": "85.27062760916874996184403572",
+  "avg_loss": "-50.96270209894512751490173434",
+  "avg_win_r": "1.67R",
+  "avg_loss_r": "-0.99R",
+  "expectancy": "0.0683R",
+  "expectancy_pct": "0.03%",
+  "profit_factor": "1.11",
+  "max_drawdown": "403.53814625305763617820028",
+  "max_drawdown_percent": "3.76%",
+  "max_win_streak": 4,
+  "max_loss_streak": 6,
+  "starting_equity": "10000",
+  "ending_equity": "10318.75505291981872513271507",
+  "backtest_start": "2025-02-05T04:00:00+00:00",
+  "backtest_end": "2025-12-25T20:00:00+00:00"
+}

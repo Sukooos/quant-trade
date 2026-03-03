@@ -1,0 +1,29 @@
+# Core
+python-dotenv>=1.0.0
+pandas>=2.0.0
+numpy>=1.26.0
+ccxt>=4.0.0
+
+# Database (Raw SQL only, NO ORM)
+psycopg2-binary>=2.9.9
+
+# Cache
+redis>=5.0.0
+
+# Validation
+pydantic>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Alerting
+python-telegram-bot>=20.0
+
+# Scheduling
+APScheduler>=3.10.0
+
+# Development
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.5.0

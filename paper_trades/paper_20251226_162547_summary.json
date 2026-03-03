@@ -1,0 +1,19 @@
+{
+  "start_balance": 2000.0,
+  "end_balance": 2033.0373871166005,
+  "total_pnl": 33.03738711660056,
+  "total_pnl_pct": 1.6518693558300281,
+  "total_trades": 51,
+  "wins": 21,
+  "losses": 30,
+  "win_rate": 0.4117647058823529,
+  "avg_win": 8.491808508644835,
+  "avg_loss": -4.843019718831366,
+  "expectancy_r": 0.13100333719542867,
+  "max_drawdown": 25.3286683314141,
+  "max_drawdown_pct": 0.01266433416570705,
+  "total_fees": 20.2108813111111,
+  "total_slippage": 8.412748415264343,
+  "halted": false,
+  "halt_reason": ""
+}

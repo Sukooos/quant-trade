@@ -1,0 +1,23 @@
+{
+  "last_updated": "2025-12-26T10:52:50.159322+00:00",
+  "starting_balance": 200.0,
+  "current_balance": 199.7,
+  "daily_pnl": -0.3,
+  "total_pnl": -0.3,
+  "open_positions": 0,
+  "open_exposure_usd": 0,
+  "max_exposure_usd": 9.5,
+  "peak_balance": 200.15,
+  "current_drawdown_pct": 0.0022483137646765777,
+  "max_drawdown_pct": 0.0022483137646765777,
+  "total_trades": 4,
+  "daily_trades": 4,
+  "winning_trades": 1,
+  "losing_trades": 3,
+  "is_halted": false,
+  "halt_reason": "",
+  "risk_level": "CRITICAL",
+  "consecutive_losses": 3,
+  "consecutive_api_errors": 0,
+  "last_daily_reset": "2025-12-26"
+}

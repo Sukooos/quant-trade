@@ -1,0 +1,66 @@
+============================================================
+MONTE CARLO RISK SIMULATION REPORT
+Generated: 2025-12-30T20:38:39.752016
+============================================================
+
+--- CONFIGURATION ---
+Simulations:       5,000
+Trades/Sim:        49
+Initial Balance:   10,000.00
+Risk per Trade:    1.00%
+Ruin Threshold:    2,000.00
+Fee Rate:          0.0000
+Slippage (R):      0.0000
+
+--- RISK METRICS ---
+Probability of Ruin:     0.00%
+P(Drawdown > 20%):       0.60%
+P(Drawdown > 30%):       0.00%
+P(Drawdown > 50%):       0.00%
+
+--- EQUITY DISTRIBUTION ---
+Mean Final Equity:       9,977.70
+Median Final Equity:     9,960.57
+Std Dev:                 788.35
+
+Equity Percentiles:
+    1th percentile:      8,269.16
+    5th percentile:      8,662.98
+   10th percentile:      9,075.55
+   25th percentile:      9,507.77
+   50th percentile:      9,960.57
+   75th percentile:      10,434.94
+   90th percentile:      10,931.90
+   95th percentile:      11,452.53
+   99th percentile:      11,997.95
+
+--- DRAWDOWN DISTRIBUTION ---
+Mean Max Drawdown:       8.80%
+Median Max Drawdown:     8.07%
+
+Drawdown Percentiles:
+    1th percentile:      2.97%
+    5th percentile:      3.99%
+   10th percentile:      4.90%
+   25th percentile:      5.96%
+   50th percentile:      8.07%
+   75th percentile:      11.00%
+   90th percentile:      13.87%
+   95th percentile:      15.76%
+   99th percentile:      19.21%
+
+--- STREAK ANALYSIS ---
+Avg Longest Losing Streak:   6.0
+Max Losing Streak (all sims): 19
+
+============================================================
+
+VERDICT
+============================================================
+✓ Ruin Risk: 0.00% < 5%
+✓ P(DD>30%): 0.00% < 20%
+✗ Median ROI: -0.39% (NEGATIVE EXPECTANCY)
+
+>>> MONTE CARLO WARNING - Review risk parameters
+
+============================================================

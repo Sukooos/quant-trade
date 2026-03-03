@@ -1,0 +1,41 @@
+{
+  "config": {
+    "n_sims": 5000,
+    "n_trades": 49,
+    "initial_balance": 10000.0,
+    "risk_per_trade": 0.01,
+    "ruin_threshold": 2000.0,
+    "fee_rate": 0.0,
+    "slippage_r": 0.0
+  },
+  "summary": {
+    "probability_of_ruin": "0.0000",
+    "mean_final_equity": "9977.70",
+    "median_final_equity": "9960.57",
+    "std_final_equity": "788.35",
+    "mean_max_drawdown": "8.80%",
+    "median_max_drawdown": "8.07%"
+  },
+  "equity_percentiles": {
+    "p1": "8269.16",
+    "p5": "8662.98",
+    "p10": "9075.55",
+    "p25": "9507.77",
+    "p50": "9960.57",
+    "p75": "10434.94",
+    "p90": "10931.90",
+    "p95": "11452.53",
+    "p99": "11997.95"
+  },
+  "drawdown_percentiles": {
+    "p1": "2.97%",
+    "p5": "3.99%",
+    "p10": "4.90%",
+    "p25": "5.96%",
+    "p50": "8.07%",
+    "p75": "11.00%",
+    "p90": "13.87%",
+    "p95": "15.76%",
+    "p99": "19.21%"
+  }
+}
